@@ -1,0 +1,3 @@
+Welcome to the simple line editor.
+Lines are stored in a singly linked list.
+Use the menu to search and replace text.
